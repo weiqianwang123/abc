@@ -227,9 +227,9 @@
       <geom type="mesh" mesh="banana_collision_3" class="toy_col"/>
     </body>
 
-    <body name="bear" pos="0.5 0.26 0.7720" quat="1 0 0 0">
+    <body name="bear" pos="0.5 0.26 0.7677" quat="1 0 0 0">
       <freejoint name="bear_joint"/>
-      <inertial pos="0 0 0" mass="0.08" diaginertia="1.067e-04 6.116e-05 1.465e-04"/>
+      <inertial pos="0 0 0" mass="0.08" diaginertia="7.437e-05 4.323e-05 1.022e-04"/>
       <geom type="mesh" mesh="bear_vis" material="bear_mat" contype="0" conaffinity="0" group="2" density="0"/>
       <geom type="mesh" mesh="bear_collision_0" class="toy_col"/>
       <geom type="mesh" mesh="bear_collision_1" class="toy_col"/>
@@ -249,9 +249,9 @@
       <geom type="mesh" mesh="bear_collision_15" class="toy_col"/>
     </body>
 
-    <body name="elephant" pos="0.5 -0.26 0.7907" quat="1 0 0 0">
+    <body name="elephant" pos="0.5 -0.26 0.7799" quat="1 0 0 0">
       <freejoint name="elephant_joint"/>
-      <inertial pos="0 0 0" mass="0.08" diaginertia="8.518e-05 1.066e-04 1.119e-04"/>
+      <inertial pos="0 0 0" mass="0.08" diaginertia="4.883e-05 6.171e-05 6.413e-05"/>
       <geom type="mesh" mesh="elephant_vis" material="elephant_mat" contype="0" conaffinity="0" group="2" density="0"/>
       <geom type="mesh" mesh="elephant_collision_0" class="toy_col"/>
       <geom type="mesh" mesh="elephant_collision_1" class="toy_col"/>
@@ -531,8 +531,8 @@
   <keyframe>
     <key name="home"
       qpos="0.55 0.0 0.7734 0.707107 0 0 0.707107
-            0.5 0.26 0.7720 1 0 0 0
-            0.5 -0.26 0.7907 1 0 0 0
+            0.5 0.26 0.7677 1 0 0 0
+            0.5 -0.26 0.7799 1 0 0 0
             0 1.047 1.047 0 0 0 0 0  0 1.047 1.047 0 0 0 0 0"
       ctrl="0 1.047 1.047 0 0 0 0  0 1.047 1.047 0 0 0 0"/>
   </keyframe>
