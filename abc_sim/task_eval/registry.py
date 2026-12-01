@@ -20,6 +20,7 @@ from abc_sim.task_eval.mug_tree import MugOnRackEvaluator
 from abc_sim.task_eval.multi_drawer import MultiDrawerSearchTargetInBinEvaluator
 from abc_sim.task_eval.mugs import MugFlipUprightEvaluator
 from abc_sim.task_eval.nuts_bolts import NutsBoltsSortingEvaluator
+from abc_sim.task_eval.pack_toys import PackToysEvaluator
 from abc_sim.task_eval.pour import PourBeadsInContainerEvaluator
 from abc_sim.task_eval.put_relative import PutRelativeEvaluator
 from abc_sim.task_eval.spell import SpellWordEvaluator
@@ -37,6 +38,7 @@ _TASK_EVALUATORS: dict[str, TaskEvaluatorFactory] = {
     "count_into_opaque_box": CountIntoOpaqueBoxEvaluator,
     "dishrack_plates_in_rack": DishrackEvaluator,
     "mug_flip_upright": MugFlipUprightEvaluator,
+    "pack_toys": PackToysEvaluator,
     "sweep_away": SweepAwayEvaluator,
     "nuts_bolts_sorting": NutsBoltsSortingEvaluator,
     "lego_blocks_sorting": LegoBlocksSortingEvaluator,

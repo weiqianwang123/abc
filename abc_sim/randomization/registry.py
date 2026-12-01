@@ -16,6 +16,7 @@ from .tasks.drawer import DrawerRandomizer
 from .tasks.mugs import MugFlipRandomizer, MugTreeRandomizer
 from .tasks.marker import MarkerRandomizer
 from .tasks.multi_drawer_search import MultiDrawerSearchRandomizer
+from .tasks.pack_toys import PackToysRandomizer
 from .tasks.pour import PourRandomizer
 from .tasks.put_relative import PutRelativeRandomizer
 from .tasks.sorting import LegoBlocksSortingRandomizer, NutsBoltsSortingRandomizer
@@ -34,6 +35,7 @@ TASK_RANDOMIZERS: dict[str, SceneRandomizer] = {
     "blocks":       BlocksRandomizer(),
     "mug_tree":     MugTreeRandomizer(),
     "mug_flip":     MugFlipRandomizer(),
+    "pack_toys":    PackToysRandomizer(),
     "ball_sorting": BallSortingRandomizer(),
     "chess":        ChessRandomizer(),
     "sweep":        SweepRandomizer(),

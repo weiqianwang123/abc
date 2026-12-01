@@ -265,6 +265,17 @@ _TASK_SPECS: tuple[SimTaskSpec, ...] = (
         ),
     ),
     SimTaskSpec(
+        name="pack_the_toys_onto_the_tray",
+        env_task="pack_toys",
+        prompt="pack the toys onto the tray",
+        description=(
+            "DATAFARM's pack toys (arXiv 2609.12316), added for CDG: take the banana "
+            "off the tray onto the table, then put both plush toys on the tray."
+        ),
+        evaluator_name="pack_toys",
+        aliases=("sim_pack_the_toys_onto_the_tray", "pack_toys"),
+    ),
+    SimTaskSpec(
         name="sweep_away_paper_scraps_from_table",
         env_task="sweep",
         prompt="sweep away paper scraps from the table",
